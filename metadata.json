@@ -1,0 +1,6 @@
+{
+  "name": "Coursezy",
+  "description": "An elegant, responsive digital product and e-book e-commerce platform featuring active search, interactive cart management, simulated payment gateway checkout, and a robust inventory manager with AI-assisted product editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
